@@ -51,7 +51,7 @@
     }
     .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(69,23,177,0.7),rgba(122,0,255,0.95));z-index:1;}
     .hero-content{position:relative;z-index:2;padding:40px 20px;}
-    .hero h1{font-family:'Cinzel',serif;font-size:clamp(36px,8vw,68px);font-weight:900;line-height:1.05;margin-bottom:16px;color:#ffd600;text-shadow:0 4px 20px rgba(0,0,0,0.4);}
+    .hero h1{font-family:'Cinzel',serif;font-size:clamp(36px,8vw,68px);font-weight:900;line-height:1.05;margin-bottom:16px;text-shadow:0 4px 20px rgba(0,0,0,0.4);}
     .hero p{font-size:clamp(16px,4vw,20px);max-width:700px;margin-bottom:32px;opacity:0.95;font-weight:500;}
     .event-card{
       background:rgba(255,255,255,0.12);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.18);
@@ -107,9 +107,9 @@
 
     /* CORES PERSONALIZADAS POR EVENTO */
     .event-item[data-title*="35 aniversário"] {
-      --cor-principal: #27ae60;
-      --cor-hover: #1e8449;
-      background: linear-gradient(135deg, #2cca6e, #27ae60);
+      --cor-principal: #4517b1;
+      --cor-hover: #3a0d8a;
+      background: linear-gradient(135deg, #6b3bbd, #4517b1);
     }
     .event-item[data-title*="culto de jovens"] {
       --cor-principal: #e74c3c;
@@ -118,9 +118,9 @@
     }
     .event-item[data-title*="CONJOOAD 2026"],
     .event-item[data-title*="CONJOAAD 2026"] {
-      --cor-principal: #e00000;
-      --cor-hover: #b30000;
-      background: linear-gradient(135deg, #ff1a1a, #e00000);
+      --cor-principal: #f19b10;
+      --cor-hover: #e67e22;
+      background: linear-gradient(135deg, #f1c40f, #f39c12);
     }
     .event-item[data-title*="HISTÓRIA DO DEPARTAMENTO"] {
       --cor-principal: #27ae60;
@@ -159,7 +159,7 @@
 
   <section class="hero" id="inicio">
     <div class="hero-content container">
-      <h1>RESULTADOS TSE </h1>
+      <h1>35° ANIVERSÁRIO — DEPT. ÁTRIOS DE ADORAÇÃO</h1>
       <p>Louvor, comunhão e transformação — venha participar dos nossos eventos e grupos de jovens.</p>
 
       <div class="event-card">
@@ -190,28 +190,46 @@
 
       <div class="events-grid" id="eventsGrid">
         <!-- Seus 4 eventos aqui (mantive exatamente como estavam) -->
-        <a href="FLAVIO.html" class="event-item" data-title="35 aniversário dept átrios de adoração">
-          <img src="flavio.webp" alt="flavio 2026">
+        <a href="35° Aniversário.html" class="event-item" data-title="35 aniversário dept átrios de adoração">
+          <img src="T2.jpg" alt="35° Aniversário">
           <div class="content">
-            <h3>FLAVIO BOLSONARO</h3>
-            <div class="meta"> </div>
-            <p>64.256.232 votos.</p>
-            <span class="btn">Eleito</span>
+            <h3>35° Aniversário</h3>
+            <div class="meta">14 e 15 de Novembro </div>
+            <p>Duas noites inesquecíveis de louvor e celebração dos 35 anos do departamento.</p>
+            <span class="btn">Ver galeria completa</span>
           </div>
         </a>
 
-
-        <a href="LULA.html" class="event-item" data-title="CONJOAAD 2026 conjoad">
-          <img src="lula.webp" alt="lula 2026" loading="lazy">
+        <a href="culto de jovem-23-11-2025.html" class="event-item" data-title="culto de jovens domingo">
+          <img src="ATRIOS.jpg" alt="Culto de Jovens" loading="lazy">
           <div class="content">
-            <h3>LULA</h3>
+            <h3>Culto de Jovens</h3>
+            <div class="meta">Domingo • 23/11/25</div>
+            <p></p>
+            <span class="btn">Ver galeria completa</span>
+          </div>
+        </a>
+
+        <a href="CONJOAAD 2026.html" class="event-item" data-title="CONJOAAD 2026 conjoad">
+          <img src="CONJOAD/CONJOADITAS.jpg" alt="CONJOAAD 2026" loading="lazy">
+          <div class="content">
+            <h3>CONJOAAD 2026</h3>
+            <div class="meta">Fevereiro 2026</div>
+            <p>O maior encontro anual de jovens, senhoras e senhores. Com pregações, louvores e transformação.</p>
+            <span class="btn">Saiba mais</span>
+          </div>
+        </a>
+
+        <a href="HISTÓRIA DO DEPARTAMENTO.html" class="event-item" data-title="HISTÓRIA DO DEPARTAMENTO">
+          <img src="hostoria do conjunto1.png" alt="História do Conjunto" loading="lazy">
+          <div class="content">
+            <h3>HISTÓRIA DO CONJUNTO</h3>
             <div class="meta"></div>
-            <p>59.826.041 votos.</p>
-            <span class="btn">Não Eleito</span>
+            <p></p>
+            <span class="btn">Ver galeria</span>
           </div>
         </a>
-
-     
+      </div>
     </div>
   </section>
 
